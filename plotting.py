@@ -41,7 +41,7 @@ def plot_directional_spectrum(spec_obj, as_period: bool = True):
          radii_labels_angle=22.5,
          cmap=cmap_spectrum,
          colorbar=True,
-         #cbar_kwargs={"label": r"Variance density spectrum ($m^2$/Hz/deg)"}
+         cbar_kwargs={"label": r"Variance density spectrum ($m^2$/Hz/deg)"},
         )
 
     ax = plt.gca()
