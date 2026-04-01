@@ -190,12 +190,3 @@ with col1:
 with col2:
     st.subheader("Directional spectrum")
     st.pyplot(fig, clear_figure=True)
-
-st.markdown("---")
-st.markdown(
-    "### Ideas for course extensions\n"
-    "1. Add a time-series plot of significant wave height next to the polar spectrum.\n"
-    "2. Let students inspect bulk parameters from the same THREDDS dataset.\n"
-    "3. Add wind arrows or wave bulk parameters for the selected timestamp.\n"
-    "4. Move the buoy metadata into a CSV or GeoJSON file."
-)
